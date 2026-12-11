@@ -11,7 +11,7 @@ Static HTML. No build step, no dependencies, no bundled assets.
 | About Us | `about-us.html` | `/about-us`, `/about` | `/about-us/` |
 | Tom Scarpello (author) | `tom-scarpello.html` | `/author/tom-scarpello`, `/meet-the-founder` | `/author/tom-scarpello/` *(new)* |
 | Testimonials | `testimonials.html` | `/testimonials` | `/testimonials/` |
-| Restomod Cars for Sale (collection) | `restomod-cars-for-sale.html` | `/restomod-cars-for-sale` | `/restomod-cars-for-sale/` *(new — proposed)* |
+| Restomod Cars for Sale (model collection) | `restomod-cars-for-sale.html` | `/restomod-cars-for-sale` | `/restomod-cars-for-sale/` *(new — proposed)* |
 
 **The hub is the deployment root**, so <https://revology-cars.vercel.app> opens the index of the
 three pages and the client can click through from there. That is a staging arrangement: on
@@ -180,35 +180,31 @@ the same verified pages, so they are Revology's own wording, not inferred from t
 
 ### Restomod Cars for Sale — `restomod-cars-for-sale.html`
 
-A proposed collection page for the broad **restomod cars for sale** query, laid out like a dealer
-category page (modelled on Gateway Classic Cars' Restomods category) but built on Revology's
-own page. It does not exist on the live site; the canonical proposes `/restomod-cars-for-sale/`.
+A proposed **model-based** collection page for the broad **restomod cars for sale** query, laid out
+like a dealer category page (modelled on Gateway Classic Cars' Restomods category) but showing
+Revology's models and build programs, **not** individual cars in stock. It does not exist on the
+live site; the canonical proposes `/restomod-cars-for-sale/`.
 
 - **It is a capture of the live `/inventory/` page**, not a rebuild: the head, header, side menu,
   hero, footer, stylesheets, Typekit fonts and scripts are the live ones. The hero's slide heading
-  becomes the page's H1 (*Restomod Cars for Sale*) with a count line under it; everything below the
-  hero is replaced. The capture's "current page" menu states are removed, since this is not the
-  inventory archive.
-- **22 cars in one grid**: the 2 inventory and 9 Certified Pre-Owned cars listed on `/inventory/`,
-  plus the 11 models in the homepage lineup as build-to-order cards. Every price, engine,
-  transmission, colour and mileage was read off that car's own registry or model page. Car #98 is
-  marked *Sale Pending* because its page says so.
-- **Availability tabs, filters and sort**: All / In Stock / Certified Pre-Owned / Build to Order;
-  year, model family, body style, engine, transmission and price band, with counts; sort by price or
-  year. Without JavaScript every card simply shows.
-- **Cards follow the live inventory card**: black, Akhand throughout, translucent badge, 4px
-  radius, white 200px *Learn More* button. Build-to-order cards add an outlined *Build* button to
-  the configurator.
+  becomes the page's H1 (*Restomod Cars for Sale*); everything below the hero is replaced. The
+  capture's "current page" menu states are removed.
+- **11 model cards**, one per model in the live homepage lineup (`/#models`), in the homepage's
+  order and titled with the model's live name. Each carries the starting price and engine read off
+  its own model page, a body-style badge, and *Explore* / *Build* buttons (the homepage's own
+  labels) to the model page and configurator. The GT500KR's configurator slug is
+  `1968-shelby-gt500kr`, which differs from its model-page slug `1968-shelby-gt500-kr`.
+- **Range tabs, filters and sort**: All / Fastbacks / Convertibles / Shelby GT / Mustang; year,
+  model family, body style, engine and starting-price band, with counts; sort by price or year.
+  Without JavaScript every card simply shows.
 - **Below the grid**: *Why Buy a Revology Restomod?*, *Ford Mustang Fastback for Sale: 1960s
-  Fastback Restomods*, *Restomod Muscle Cars for Sale*, an In Stock / CPO / Build comparison table,
-  *How Do You Buy a Restomod From Revology?*, an FAQ, and the same build banner as the Boss pages.
-  Facts come from the FAQ, How to Order and model pages (lead time, 1-2-5 warranty, payment
-  schedule, licensing, resale, 420+ cars in twenty countries).
-- **JSON-LD**: `CollectionPage`, `BreadcrumbList`, an `ItemList` of 22 `Product` + `Car` items with
-  offers (`InStock`, `PreOrder` for builds, `LimitedAvailability` for the pending car), and
-  `FAQPage`.
-- **Inventory goes stale.** The cars and prices are as listed on 11 December 2026. Re-check
-  `/inventory/` before this goes live.
+  Fastback Restomods*, *Restomod Muscle Cars for Sale*, *What Comes With Every Revology Restomod
+  Model?*, *How Do You Buy a Restomod From Revology?*, an FAQ, and the same build banner as the Boss
+  pages. Facts come from the FAQ, How to Order and model pages.
+- **JSON-LD**: `CollectionPage`, `BreadcrumbList`, an `ItemList` of 11 `Product` + `Car` models with
+  `MadeToOrder` offers at their starting prices, and `FAQPage`.
+- **Prices go stale.** Starting prices are as listed on 11 December 2026; re-check the model pages
+  before this goes live.
 
 ### Tom Scarpello — `tom-scarpello.html`
 
