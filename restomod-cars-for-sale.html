@@ -2223,11 +2223,13 @@ jQuery(document).ready(function() {
 <!-- rv-collection:end -->
 <!-- rv-seo:start -->
 		<section class="rv-cta rv-cta--top" aria-labelledby="rv-cta-top-title">
-			<div class="rv-cta__band" style="background-image:url('https://revologycars.com/wp-content/uploads/2024/10/1968-revology-shelby-gt350-title2.webp')">
+			<div class="rv-cta__band">
 				<div class="rv-cta__body">
-					<p class="rv-cta__eyebrow">Available Now or Built to Order</p>
-					<h2 class="rv-cta__title" id="rv-cta-top-title">Find Your Revology Restomod</h2>
-					<p class="rv-cta__text">See the Revology Mustangs and Shelby GTs available now in inventory, or learn how to order a new restomod built to your specification.</p>
+					<div class="rv-cta__copy">
+						<p class="rv-cta__eyebrow">Available Now or Built to Order</p>
+						<h2 class="rv-cta__title" id="rv-cta-top-title">Find Your Revology Restomod</h2>
+						<p class="rv-cta__text">See the Revology Mustangs and Shelby GTs available now in inventory, or learn how to order a new restomod built to your specification.</p>
+					</div>
 					<div class="rv-cta__actions">
 						<a class="rv-cta__btn rv-cta__btn--solid" href="https://revologycars.com/inventory/">View Inventory</a>
 						<a class="rv-cta__btn rv-cta__btn--ghost" href="https://revologycars.com/how-to-order/">How to Order</a>
@@ -2339,10 +2341,15 @@ section.rv-cta a.rv-cta__btn--solid{background:#fff;color:#000}
 section.rv-cta a.rv-cta__btn--solid:hover,section.rv-cta a.rv-cta__btn--solid:focus{background:#C59F55;border-color:#C59F55;color:#000}
 section.rv-cta a.rv-cta__btn--ghost{background:transparent;color:#fff}
 section.rv-cta a.rv-cta__btn--ghost:hover,section.rv-cta a.rv-cta__btn--ghost:focus{background:#fff;color:#000}
-section.rv-cta.rv-cta--top{padding-bottom:0}
-.rv-cta--top + .rv-seo{padding-top:5rem}
-@media (max-width:1033px){section.rv-cta{padding:4rem 1rem 4rem}.rv-cta__body{padding:3rem 2.5rem}}
-@media (max-width:767px){section.rv-cta{padding:3rem 10px 3rem}section.rv-cta.rv-cta--top{padding-bottom:0}.rv-cta--top + .rv-seo{padding-top:3rem}.rv-cta__band{min-height:0}.rv-cta__band:before{background:rgba(0,0,0,.72)}.rv-cta__body{padding:2.5rem 1.5rem}.rv-cta__actions{flex-direction:column}section.rv-cta a.rv-cta__btn{width:100%}}
+section.rv-cta.rv-cta--top{padding:0;background:#212121}
+.rv-cta--top .rv-cta__band{min-height:0;border-radius:0;background:#212121}
+.rv-cta--top .rv-cta__band:before{display:none}
+.rv-cta--top .rv-cta__body{display:flex;align-items:center;justify-content:space-between;gap:3rem;width:100%;max-width:none;padding:4rem 5rem}
+.rv-cta--top .rv-cta__copy{max-width:760px}
+.rv-cta--top .rv-cta__text{margin:0}
+.rv-cta--top .rv-cta__actions{flex:0 0 auto}
+@media (max-width:1033px){.rv-cta--top .rv-cta__body{flex-direction:column;align-items:flex-start;gap:2rem;padding:3.5rem 1rem}section.rv-cta{padding:4rem 1rem 4rem}.rv-cta__body{padding:3rem 2.5rem}}
+@media (max-width:767px){section.rv-cta{padding:3rem 10px 3rem}.rv-cta--top .rv-cta__body{padding:3rem 10px}.rv-cta__band{min-height:0}.rv-cta__band:before{background:rgba(0,0,0,.72)}.rv-cta__body{padding:2.5rem 1.5rem}.rv-cta__actions{flex-direction:column}section.rv-cta a.rv-cta__btn{width:100%}}
 </style>
 		<section class="rv-cta" aria-labelledby="rv-cta-title">
 			<div class="rv-cta__band" style="background-image:url('https://revologycars.com/wp-content/uploads/2025/04/1968-revology-mustang-gt-22-fastback-280-01.jpg')">
