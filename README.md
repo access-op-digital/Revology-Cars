@@ -197,9 +197,8 @@ live site; the canonical proposes `/restomod-cars-for-sale/`.
 - **Range tabs, filters and sort**: All / Fastbacks / Convertibles / Shelby GT / Mustang; year,
   model family, body style, engine and starting-price band, with counts; sort by price or year.
   Without JavaScript every card simply shows.
-- **Below the grid**: *Why Buy a Revology Restomod?*, *Ford Mustang Fastback for Sale: 1960s
-  Fastback Restomods*, *Restomod Muscle Cars for Sale*, *What Comes With Every Revology Restomod
-  Model?*, *How Do You Buy a Restomod From Revology?*, an FAQ, and the same build banner as the Boss
+- **Below the grid**: *Why Buy a Revology Restomod Classic Car?* (eight numbered benefits),
+  *What Comes With Every Revology Restomod Model?*, *How to Buy a Restomod From Revology Cars?*, an FAQ, and the same build banner as the Boss
   pages. Facts come from the FAQ, How to Order and model pages.
 - **JSON-LD**: `CollectionPage`, `BreadcrumbList`, an `ItemList` of 11 `Product` + `Car` models with
   `MadeToOrder` offers at their starting prices, and `FAQPage`.
