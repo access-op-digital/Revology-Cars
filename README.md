@@ -11,7 +11,8 @@ Static HTML. No build step, no dependencies, no bundled assets.
 | About Us | `about-us.html` | `/about-us`, `/about` | `/about-us/` |
 | Tom Scarpello (author) | `tom-scarpello.html` | `/author/tom-scarpello`, `/meet-the-founder` | `/author/tom-scarpello/` *(new)* |
 | Testimonials | `testimonials.html` | `/testimonials` | `/testimonials/` |
-| Restomod Cars for Sale (model collection) | `restomod-cars-for-sale.html` | `/restomod-cars-for-sale` | `/restomod-cars-for-sale/` *(new — proposed)* |
+| Restomods for Sale (inventory collection) | `restomod-cars-for-sale.html` | `/restomod-cars-for-sale`, `/restomods-for-sale` | `/restomods-for-sale/` *(new — proposed)* |
+| Mustang Fastback for Sale | `mustang-fastback-for-sale.html` | `/mustang-fastback-for-sale` | `/mustang-fastback-for-sale/` *(new — proposed)* |
 
 **The hub is the deployment root**, so <https://revology-cars.vercel.app> opens the index of the
 three pages and the client can click through from there. That is a staging arrangement: on
@@ -178,32 +179,22 @@ nine (#2, #3, #8, #9, #29 mismatched, and #40, #70, #93, #94 have no page) carry
 account still appears in full, just without a way through. Model names on the cards come from
 the same verified pages, so they are Revology's own wording, not inferred from the quote.
 
-### Restomod Cars for Sale — `restomod-cars-for-sale.html`
+### Restomods for Sale — `restomod-cars-for-sale.html`
 
-A proposed **model-based** collection page for the broad **restomod cars for sale** query, laid out
-like a dealer category page (modelled on Gateway Classic Cars' Restomods category) but showing
-Revology's models and build programs, **not** individual cars in stock. It does not exist on the
-live site; the canonical proposes `/restomod-cars-for-sale/`.
+Replaces the earlier model-based collection page. An **inventory** collection page for *restomods for sale*,
+built in Revology's brand (logo, fonts, header, footer, images from revologycars.com).
 
-- **It is a capture of the live `/inventory/` page**, not a rebuild: the head, header, side menu,
-  hero, footer, stylesheets, Typekit fonts and scripts are the live ones. The hero's slide heading
-  becomes the page's H1 (*Restomod Cars for Sale*); everything below the hero is replaced. The
-  capture's "current page" menu states are removed.
-- **11 model cards**, one per model in the live homepage lineup (`/#models`), in the homepage's
-  order and titled with the model's live name. Each carries the starting price and engine read off
-  its own model page, a body-style badge, and *Explore* / *Build* buttons (the homepage's own
-  labels) to the model page and configurator. The GT500KR's configurator slug is
-  `1968-shelby-gt500kr`, which differs from its model-page slug `1968-shelby-gt500-kr`.
-- **Range tabs, filters and sort**: All / Fastbacks / Convertibles / Shelby GT / Mustang; year,
-  model family, body style, engine and starting-price band, with counts; sort by price or year.
-  Without JavaScript every card simply shows.
-- **Below the grid**: *Why Buy a Revology Restomod Classic Car?* (eight numbered benefits),
-  *What Comes With Every Revology Restomod Model?*, *How to Buy a Restomod From Revology Cars?*, an FAQ, and the same build banner as the Boss
-  pages. Facts come from the FAQ, How to Order and model pages.
-- **JSON-LD**: `CollectionPage`, `BreadcrumbList`, an `ItemList` of 11 `Product` + `Car` models with
-  `MadeToOrder` offers at their starting prices, and `FAQPage`.
-- **Prices go stale.** Starting prices are as listed on 11 December 2026; re-check the model pages
-  before this goes live.
+- Compact above the fold: H1, one line, *Build yours*; desktop filters in a sticky left sidebar so three
+  cars and their prices show before scrolling; phone gets a *Filter & sort* drawer.
+- Car cards with price, VIN, mileage, engine, *View car*, *Check availability* (prefilled enquiry) and tap-to-call.
+- Owner reviews with a lead-in, FAQ, semantic copy (entity attributes, n-grams) from the ranking-page gap analysis.
+- JSON-LD: CollectionPage, BreadcrumbList, ItemList of Car/Product with Offer, FAQPage. Canonical proposes `/restomods-for-sale/`.
+- Shared assets in `/assets/` (`restomods.css`, `restomods.js`, logo, BBB badge).
+
+### Mustang Fastback for Sale — `mustang-fastback-for-sale.html`
+
+New page on the same template, filtered to fastbacks, with its own copy, history section and six FAQs.
+Links to and from the restomods page. Canonical proposes `/mustang-fastback-for-sale/`.
 
 ### Tom Scarpello — `tom-scarpello.html`
 
